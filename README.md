@@ -1,16 +1,22 @@
-### HELLO 👋 , Hope you are doing fine , I am Aravind S and upnext is a little something about the current me ..
-- Primarily Blockchain Developer.
-- I'm currently learning Solidity, Defi, smart contract Optimization and security in depth.  
-- I know the basics of web2 development and have done few projects in it.
-- How to reach me : --**[Linkedin](http://www.linkedin.com/in/aravind-s-088367291) -- [Mail](mailto:aravindvasang@gmail.com) -- [Resume](https://drive.google.com/file/d/10RKPi6j6X5Ew1CTT2VD2kbTLr9ieqggQ/view?usp=drive_link) --[Personal Website](https://portfolio-five-jade-58.vercel.app/).** 
+## 👋 Hi, I'm Aravind S  
+**Blockchain Protocol / Smart Contract Developer**
 
-**Languages:**  **Solidity, JavaScript, Python**, Node js , Next js, React js.
-<br>
-**Tools/Frameworks:**  **Web3 js, Ether js**,**Truffle , Hardhat , Foundry , Ganache , Remix.**
-<br>
-<br>
-Here is my languages used stats on github:
+- Building smart contracts & blockchain protocols across **Ethereum & Solana ecosystems**  
+- Working with **DeFi, L2/L3 chains, zk-proofs, MPC wallets, RWAs, and cross-chain systems**  
+- Focused on **security, optimization, and scalable architecture**
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aravinds2511)](https://github.com/anuraghazra/github-readme-stats)
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=aravinds2511)](https://github.com/anuraghazra/github-readme-stats)
-<br> 
+### 🛠 Tech Stack
+**Languages**  
+Solidity · Yul · Rust · Golang · TypeScript · JavaScript · Python · C · SQL  
+
+**Frameworks & Tools**  
+Foundry · Hardhat · Truffle · Anchor · Remix · Slither · Certora · Web3.js · Ethers.js ·  
+Node.js · React · Next.js · React Native
+
+### 🔗 Connect
+- LinkedIn: http://www.linkedin.com/in/aravind-s-088367291  
+- Email: aravindvasang@gmail.com  
+- Resume: https://drive.google.com/file/d/10RKPi6j6X5Ew1CTT2VD2kbTLr9ieqggQ/view  
+- Portfolio: https://portfolio-five-jade-58.vercel.app  
+
+---
