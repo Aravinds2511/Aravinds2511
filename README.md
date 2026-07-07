@@ -16,7 +16,7 @@ Node.js · React · Next.js · React Native
 ### 🔗 Connect
 - LinkedIn: http://www.linkedin.com/in/aravind-s-088367291  
 - Email: aravindvasang@gmail.com  
-- Resume: https://drive.google.com/file/d/10RKPi6j6X5Ew1CTT2VD2kbTLr9ieqggQ/view  
+- Resume: https://drive.google.com/file/d/13uI1wax37l2TZ2NvDTvMY5NbrgOazxu0/view?usp=sharing  
 - Portfolio: https://portfolio-five-jade-58.vercel.app  
 
 ---
