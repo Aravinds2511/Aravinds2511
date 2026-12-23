@@ -1,17 +1,27 @@
 ## 👋 Hi, I'm Aravind S  
-**Blockchain Protocol / Smart Contract Developer**
+**AI Engineer | Backend Engineer**
 
-- Building smart contracts & blockchain protocols across **Ethereum & Solana ecosystems**  
-- Working with **DeFi, L2/L3 chains, zk-proofs, MPC wallets, RWAs, and cross-chain systems**  
-- Focused on **security, optimization, and scalable architecture**
+- Building AI-powered applications using **Python, LLMs, RAG, and Generative AI**
+- Working with **LLM integrations, embeddings, vector databases, hybrid search, and AI evaluation**
+- Developing scalable backend systems and REST APIs using **Python, FastAPI, Node.js, and TypeScript**
+- Experienced in **DeFi, smart contracts, and blockchain protocols** across Ethereum and Solana ecosystems
 
 ### 🛠 Tech Stack
-**Languages**  
-Solidity · Yul · Rust · Golang · TypeScript · JavaScript · Python · C · SQL  
 
-**Frameworks & Tools**  
-Foundry · Hardhat · Truffle · Anchor · Remix · Slither · Certora · Web3.js · Ethers.js ·  
-Node.js · React · Next.js · React Native
+**AI & Generative AI**  
+Python · RAG · LLMs · Embeddings · pgvector · Hybrid Search · OpenAI API · Gemini API · Ollama · LLM Evaluation
+
+**Backend & Databases**  
+FastAPI · Node.js · Express.js · NestJS · PostgreSQL · MongoDB · Redis · SQLAlchemy · Pydantic · Prisma
+
+**Languages**  
+Python · TypeScript · JavaScript · Go · SQL · Solidity · Rust
+
+**Tools & Infrastructure**  
+Docker · Git · GitHub Actions · Pytest · Vitest · Foundry · Hardhat
+
+**Blockchain**  
+Ethereum · Solana · EVM · DeFi · Smart Contracts · Web3.js · Ethers.js · Anchor
 
 ### 🔗 Connect
 - LinkedIn: http://www.linkedin.com/in/aravind-s-088367291  
